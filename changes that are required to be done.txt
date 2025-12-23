@@ -1,0 +1,14 @@
+# add , header container to serviceslearnmore.html
+remove all the form type options provided in Learn more of Robotics, Steamm, Engineering Media, Software Training, Civil Engineering and Digital Marketing, sections,
+
+# exact page responsiveness of header container exactly same as of the landing homepage,
+
+# add same header for eventsexpo, highlightsexpo, and partnersexp,html
+
+# also add a suitable footer , matching with the bottom contnets of the footer of the landing page 
+
+# in the form page after clicking contact us button, in that form page, add simply a back to home button on the top left of the screen 
+
+# and also create a read more separate page for the hero section "read more " button in the landing page 
+
+# and create blogs page for the website 
